@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>HONGYUZHNEG — Digital Artist & Visual Creator</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M25 0 Q26 24 50 25 Q26 26 25 50 Q24 26 0 25 Q24 24 25 0' fill='%232036e4'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/portrait.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=journal-scroll1">
+  <script defer src="lettering.js"></script>
+  <script defer src="flight.js"></script>
+  <script defer src="motion.js"></script>
+  <script defer src="site.js?v=journal-lang1"></script>
+  <script defer src="arcade.js?v=journal-reflection1"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="spark" viewBox="0 0 100 100"><path d="M50 0C55 35 65 45 100 50C65 55 55 65 50 100C45 65 35 55 0 50C35 45 45 35 50 0Z" fill="currentColor"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12H21M12 3L21 12L12 21" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24">
+      <polyline points="7,2 17,12 7,22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/>
+    </symbol>
+    <symbol id="logotype" viewBox="0 0 97 38">
+      <g fill="currentColor" transform="translate(8 3) skewX(-14)">
+        <path d="M0 0H9V12H19V0H28V32H19V20H9V32H0Z"/>
+        <path d="M28 0H38L44 12L50 0H60L48 21V32H39V21Z"/>
+        <path d="M61 0H86V7L69 24H85V32H56V25L74 8H57Z"/>
+      </g>
+    </symbol>
+  </svg>
+  <main>
+    <section class="opener" id="home" aria-label="HONGYUZHNEG">
+      <div class="poster">
+        <header class="header">
+          <a class="logo" href="#home" aria-label="HONGYUZHNEG home" data-label-zh="HONGYUZHNEG 首页"><svg><use href="#logotype"/></svg><svg class="logo-star"><use href="#spark"/></svg></a>
+          <nav class="menu" aria-label="Main" data-label-zh="主导航">
+            <a href="#home" aria-current="page" data-zh="首页">Home</a>
+            <a href="#work" data-zh="作品">Work</a>
+            <a href="#about" data-zh="关于">About</a>
+          </nav>
+          <div class="utilities">
+            <button class="lang mono" aria-label="切换到中文">中</button>
+            <a class="talk" href="#arcade"><span data-zh="街机厅">Arcade</span><svg class="arrow up-right"><use href="#arrow"/></svg></a>
+          </div>
+        </header>
+        <h1><span class="sr">HONGYUZHNEG</span><canvas aria-hidden="true" id="wordmark"></canvas></h1>
+        <div class="marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <img class="portrait" src="assets/portrait.webp" alt="Pencil sketch of a figure reclining in a chair" fetchpriority="high">
+        <div class="intro">
+          <h2><span data-zh="数字艺术家">Digital Artist &amp;</span><br><span data-zh="视觉创作者">Visual Creator</span><b>.</b></h2>
+          <p data-zh="我用空间、动态影像与游戏，讲述可以走进其中的故事。">I build worlds through spatial design,<br> brand films and games.</p>
+        </div>
+        <svg class="orbit" viewBox="0 0 250 178" fill="none" aria-hidden="true">
+          <g transform="rotate(-23 126 90)" stroke="#181817" stroke-width="1.55">
+            <ellipse cx="126" cy="91" rx="123" ry="32"/>
+            <path d="M10 102C-6 71 76 55 151 58S253 82 245 95C231 114 168 125 104 122"/>
+          </g>
+          <use href="#spark" x="62" y="22" width="134" height="134" transform="rotate(9 129 89)"/>
+          <use href="#spark" x="162" y="4" width="41" height="41"/>
+          <use href="#spark" x="50" y="121" width="47" height="47"/>
+          <path d="M65 130Q148 111 202 68" stroke="#181817" stroke-width="1.6"/>
+        </svg>
+        <div class="head-foot">
+          <a class="scroll mono" href="#work"><span><svg class="arrow"><use href="#arrow"/></svg></span><span data-zh="向下探索">Scroll to explore</span></a>
+          <div class="folio mono"><span data-zh="作品集">Portfolio</span> ©2026<i aria-hidden="true"></i></div>
+        </div>
+      </div>
+    </section>
+    <section id="work" class="works">
+      <div class="section-label mono"><svg><use href="#spark"/></svg><span data-zh="精选作品">Selected work</span></div>
+      <div class="index-list">
+        <a href="#spatial"><i></i><span class="reveal" data-zh="空间设计">Spatial Design</span><svg class="arrow"><use href="#arrow"/></svg></a>
+        <a href="#brand"><i></i><span class="reveal" data-zh="品牌设计">Brand Design</span><svg class="arrow"><use href="#arrow"/></svg></a>
+        <a href="#game"><i></i><span class="reveal" data-zh="游戏设计">Game Design</span><svg class="arrow"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="gallery" id="spatial" aria-labelledby="space-title">
+      <div class="chapter">
+        <h2 id="space-title" class="reveal" data-zh="空间设计">Spatial Design</h2>
+        <div class="controls">
+          <button class="prev" aria-label="Previous space" data-label-zh="上一张空间设计图"><svg class="arrow"><use href="#chevron"/></svg></button>
+          <button class="next" aria-label="Next space" data-label-zh="下一张空间设计图"><svg class="arrow"><use href="#chevron"/></svg></button>
+        </div>
+      </div>
+      <div class="spatial-layout">
+        <div class="photos">
+          <button class="enlarge" aria-label="View full image" data-label-zh="查看完整大图">
+            <img src="assets/space-1.webp" alt="Courtyard" loading="lazy">
+            <img src="assets/space-2.webp" alt="Mountain Reading Room" loading="lazy" hidden>
+            <img src="assets/space-3.webp" alt="Across the Sea" loading="lazy" hidden>
+            <img src="assets/space-4.webp" alt="Anatomy of a House" loading="lazy" hidden>
+            <img src="assets/space-5.webp" alt="A Street in Panorama" loading="lazy" hidden>
+            <img src="assets/space-6.webp" alt="Wong Nai Siong Memorial" loading="lazy" hidden>
+            <svg class="arrow up-right"><use href="#arrow"/></svg>
+          </button>
+        </div>
+        <div class="spatial-meta">
+          <div class="caption" aria-live="polite">
+            <span class="mono">01 / 06</span>
+            <div><h3 data-zh="下沉式庭院">Courtyard</h3><p data-zh="木质长椅绕着火盆转折，观赏草和低位灯光围合出下沉的休息区。">A recessed seating area gathers around a fire bowl, framed by ornamental grasses and warm light.</p></div>
+            <div hidden><h3 data-zh="山景阅览室">Mountain Reading Room</h3><p data-zh="书架与木柱沿开窗展开，山景和日光从整面窗引入阅读区。">Open views across the valley bring daylight deep into the timber reading room.</p></div>
+            <div hidden><h3 data-zh="远渡南洋展廊">Across the Sea</h3><p data-zh="老照片沿木柱依次排开，参观动线通向讲述下南洋历史的沙盘。">Archival photographs follow a timber colonnade to a model exploring the history of migration to Southeast Asia.</p></div>
+            <div hidden><h3 data-zh="木构建筑拆解展陈">Anatomy of a House</h3><p data-zh="屋顶、梁架和基座依次悬置，让人沿着建筑中轴看清木构之间的关系。">A suspended model separates the roof, frame and foundations of a traditional house.</p></div>
+            <div hidden><h3 data-zh="街景长卷">A Street in Panorama</h3><p data-zh="弧形展幕将街市长卷展开，观众从长椅上可以同时看到街巷的两端。">A curved screen wraps a hand-drawn street scene around the seating area.</p></div>
+            <div hidden><h3 data-zh="黄乃裳纪念展馆">Wong Nai Siong Memorial</h3><p data-zh="金属网板穿插在木柱之间，串联人物肖像、手稿和历史照片。">Perforated panels carry portraits and documents between the existing timber columns.</p></div>
+          </div>
+          <div class="thumbs">
+            <button aria-label="Courtyard" aria-pressed="true"><img src="assets/space-1.webp" alt="" loading="lazy"></button>
+            <button aria-label="Mountain Reading Room" aria-pressed="false"><img src="assets/space-2.webp" alt="" loading="lazy"></button>
+            <button aria-label="Across the Sea" aria-pressed="false"><img src="assets/space-3.webp" alt="" loading="lazy"></button>
+            <button aria-label="Anatomy of a House" aria-pressed="false"><img src="assets/space-4.webp" alt="" loading="lazy"></button>
+            <button aria-label="A Street in Panorama" aria-pressed="false"><img src="assets/space-5.webp" alt="" loading="lazy"></button>
+            <button aria-label="Wong Nai Siong Memorial" aria-pressed="false"><img src="assets/space-6.webp" alt="" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="brand" id="brand" aria-labelledby="brand-title">
+      <div class="motion-stage">
+        <div class="chapter">
+          <h2 id="brand-title" class="reveal" data-zh="品牌设计">Brand Design</h2>
+          <span class="mono" data-zh="动效示例">Motion demo</span>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div>Motion — Motion — Motion — Motion — Motion —</div>
+          <div>Brand Films — Brand Films — Brand Films —</div>
+          <div>Identity — Identity — Identity — Identity —</div>
+        </div>
+        <div class="reel">
+          <div class="film">
+            <canvas id="brand-film" width="1280" height="720" aria-label="Phase, a kinetic typography and motion identity study" data-label-zh="Phase 动态标识示例"></canvas>
+            <button class="play-toggle mono" aria-label="Pause animation"><span>Ⅱ</span></button>
+          </div>
+        </div>
+        <div class="film-title"><h3>Phase</h3><span data-zh="细线环绕字标，随节拍伸展、收拢。">Waves of fine lines pulse around the wordmark.</span></div>
+      </div>
+    </section>
+    <section class="game" id="game" aria-labelledby="game-title">
+      <div class="flight">
+        <div class="chapter">
+          <h2 id="game-title" class="reveal" data-zh="游戏设计">Game Design</h2>
+          <a href="#arcade" class="mono"><span data-zh="前往街机">Arcade</span><svg class="arrow"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="viewport">
+          <div class="space-map"></div>
+          <canvas id="ships" role="img" aria-label="Three pairs of pixel spacecraft and bosses flying through space" data-label-zh="三组像素飞船与首领在太空中飞行"></canvas>
+          <div class="stage-info mono"><span>Stage 01 / 03</span><div><i></i><i></i><i></i></div></div>
+          <button class="flight-toggle mono" aria-label="Pause flight">Ⅱ</button>
+        </div>
+      </div>
+    </section>
+    <section id="arcade" class="arcade" aria-label="Arcade" data-label-zh="街机厅">
+      <div class="game-backdrop" aria-hidden="true">
+        <div class="galaxy-poster"><div class="poster-ship"></div></div>
+        <img class="archive-poster" src="assets/archive-404.jpg" alt="" decoding="async">
+      </div>
+      <div class="machine">
+        <img src="assets/cabinet.webp" loading="lazy" alt="Cream and blue retro arcade cabinet">
+        <a class="screen" aria-label="Play Echoes of a Fallen Galaxy" href="https://haiyetsu.github.io/echoes-of-a-fallen-galaxy/EOGALL.html" target="_blank" rel="noopener"><canvas id="cover" width="640" height="456"></canvas></a>
+      </div>
+      <div class="game-detail">
+        <div class="section-label mono"><svg><use href="#spark"/></svg><span data-zh="街机游戏">Arcade</span><span data-zh="虚拟现实 · 团队作品" hidden>VR · Team project</span></div>
+        <div class="games" aria-live="polite">
+          <article>
+            <h3 data-zh="失落银河战纪">Echoes of a<br>Fallen Galaxy</h3>
+            <p data-zh="选择红、琥珀或蓝色机体，穿越行星与残骸散落的银河。在战役中逐关挑战首领，或在无尽模式中试试自己能飞多远。">Choose a red, amber or blue ship and fly through fields of orbital debris. Face a series of bosses in the campaign or see how far you can go in endless mode.</p>
+            <div class="game-actions">
+              <button class="game-link" aria-haspopup="dialog" aria-controls="journal"><span data-zh="了解更多">Learn more</span><svg class="arrow up-right"><use href="#arrow"/></svg></button>
+              <a class="offline" href="games/galaxy/index.html" target="_blank" rel="noopener" data-zh="离线版">Offline version</a>
+            </div>
+          </article>
+          <article hidden>
+            <h3 data-zh="第404号档案馆 VR">Archive 404 VR</h3>
+            <p data-zh="从一间纯白的画廊出发，走进《阿尔勒的卧室》《戈尔康达》和《夜游者》。在三幅画里找回钥匙、咖啡票和银戒指，拼起一位老画家的记忆。支持桌面浏览和 WebXR。">Step into three paintings to piece together an aging artist’s memories. Find a brass key, a coffee ticket and a silver ring in the worlds of Van Gogh, Magritte and Hopper. Explore on desktop or in WebXR.</p>
+            <div class="game-actions">
+              <button class="game-link" aria-haspopup="dialog" aria-controls="journal"><span data-zh="了解更多">Learn more</span><svg class="arrow up-right"><use href="#arrow"/></svg></button>
+            </div>
+          </article>
+        </div>
+        <div class="controls">
+          <span class="mono" aria-live="polite">01 / 02</span>
+          <button class="prev" aria-label="Previous game" data-label-zh="上一款游戏"><svg class="arrow"><use href="#chevron"/></svg></button>
+          <button class="next" aria-label="Next game" data-label-zh="下一款游戏"><svg class="arrow"><use href="#chevron"/></svg></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="about">
+    <section>
+      <h2 class="reveal" data-zh="关于我">About me</h2>
+      <p data-zh="我是 HONGYUZHNEG，数字艺术家、视觉创作者。我喜欢在不同的尺度下设计动线，从人在展厅里穿过一道光，到镜头绕过一个标志，再到飞船掠过一颗行星。">I’m HONGYUZHNEG, a digital artist and visual creator. I design for movement at different scales, from a visitor walking through a room of light to a ship drifting past a planet.</p>
+    </section>
+    <div class="footer-links">
+      <a class="logo" href="#home" aria-label="Home" data-label-zh="返回首页"><svg><use href="#logotype"/></svg><svg class="logo-star"><use href="#spark"/></svg></a>
+      <nav><a href="#spatial" data-zh="空间设计">Spatial Design</a><a href="#brand" data-zh="品牌设计">Brand Design</a><a href="#game" data-zh="游戏设计">Game Design</a></nav>
+      <a class="back mono" href="#home"><span data-zh="返回顶部">Back to top</span><svg class="arrow"><use href="#arrow"/></svg></a>
+    </div>
+    <small class="mono">©2026 HONGYUZHNEG</small>
+  </footer>
+  <dialog id="journal" lang="zh-CN" aria-labelledby="journal-name journal-title">
+    <div class="journal-layout">
+      <header class="journal-bar">
+        <svg class="journal-star" aria-hidden="true"><use href="#spark"/></svg>
+        <div>
+          <div id="journal-name" class="mono" data-zh="开发日志">Development log</div>
+          <h2 id="journal-title"></h2>
+        </div>
+        <button type="button" class="journal-lang" aria-label="切换到英文">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M2.5 12h19"/>
+          </svg>
+          <span>EN</span>
+        </button>
+        <a class="game-link" href="https://haiyetsu.github.io/echoes-of-a-fallen-galaxy/EOGALL.html" target="_blank" rel="noopener"><span data-zh="进入游戏">Play game</span><svg class="arrow up-right"><use href="#arrow"/></svg></a>
+        <a class="game-link" href="https://jianhaozhouglitch.github.io/Archive404-VR/" target="_blank" rel="noopener" hidden><span data-zh="进入档案馆">Explore in 3D</span><svg class="arrow up-right"><use href="#arrow"/></svg></a>
+        <button class="journal-close" autofocus aria-label="Close development log" data-label-zh="关闭开发日志"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3L21 21M3 21L21 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      </header>
+      <div class="journal-body"></div>
+      <button class="journal-top mono"><span data-zh="回到顶部">Back to top</span><svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+  <dialog class="viewer" aria-labelledby="space-title"><button class="close" aria-label="Close" data-label-zh="关闭大图">×</button><div class="zoom"><img alt=""></div>
+    <div class="controls">
+      <button class="prev" aria-label="Previous image" data-label-zh="上一张"><svg class="arrow"><use href="#chevron"/></svg></button>
+      <button class="next" aria-label="Next image" data-label-zh="下一张"><svg class="arrow"><use href="#chevron"/></svg></button>
+    </div>
+  </dialog>
+  
+</body>
+</html>
